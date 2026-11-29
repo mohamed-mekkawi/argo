@@ -1,11 +1,11 @@
-replicaCount: 4
+replicaCount: 5
 
 image:
   repository: nginx
   tag: alpine
   pullPolicy: IfNotPresent
 
-containerPort: 80
+containerPort: 90
 
 service:
   type: ClusterIP
