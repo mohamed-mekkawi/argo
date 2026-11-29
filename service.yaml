@@ -9,5 +9,5 @@ spec:
     app: nginx
 
   ports:
-    - port: 90
+    - port: 80
       targetPort: 8070
